@@ -1,4 +1,4 @@
-When we talk about online streaming, there are many terms we come across in our daily life, IPTV is one of them. You may experience a paradigm shift from older modes of broadcasting like cable or satellite TV to internet-based streaming and,  {IPTV Services}(https://iptvpoint.com/page/) as a system has a major role to play in it.  
+When we talk about online streaming, there are many terms we come across in our daily life, IPTV is one of them. You may experience a paradigm shift from older modes of broadcasting like cable or satellite TV to internet-based streaming and,  [IPTV Services](https://iptvpoint.com/page/) as a system has a major role to play in it.  
 
 Customers essentially don’t bother about the content as much as they care about the access to the content. This is where IPTV comes into existence.
 
